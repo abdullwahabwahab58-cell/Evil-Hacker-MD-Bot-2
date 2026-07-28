@@ -1,0 +1,9 @@
+node_modules
+auth_info
+data/*.json
+!data/bot_data.json
+.env
+*.log
+.pnpm-debug.log*
+pnpm-lock.yaml
+package-lock.json
